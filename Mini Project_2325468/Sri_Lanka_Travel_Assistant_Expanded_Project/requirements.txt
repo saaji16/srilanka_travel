@@ -1,0 +1,9 @@
+No external packages are required.
+
+This project uses Python standard libraries only:
+- csv
+- os
+- re
+- string
+- datetime
+- tkinter

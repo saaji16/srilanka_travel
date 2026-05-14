@@ -1,0 +1,5 @@
+service,simulation_response,keywords
+Hotel booking simulation,"I can suggest types of accommodation such as hotels, hostels, guest houses and homestays based on your budget, but I cannot make real bookings.",hotel booking|book hotel|reservation|stay
+Train ticket guidance,"I can explain common train routes and remind you to book popular routes early, but I cannot buy tickets.",train ticket|book train|railway ticket
+Tour planning simulation,"I can create a simple sample itinerary and suggest places, but I cannot connect to real tour companies or payment systems.",tour booking|package|book tour
+Airport transfer guidance,"I can explain common airport transfer choices such as taxi, bus or hotel pickup, but I cannot order a car.",airport taxi|transfer|pickup
